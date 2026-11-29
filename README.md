@@ -14,14 +14,14 @@ x install ku
 
 ## Code insight
 
-Total: **16,229** lines of code across **101** files in the top 5 languages.
+Total: **18,639** lines of code across **106** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 16,088 | 1,153 | 1,720 | 92 |
+| Go | 18,498 | 1,235 | 1,919 | 97 |
 | Sh | 115 | 1 | 21 | 1 |
 | Makefile | 26 | 4 | 8 | 1 |
-| Markdown | 0 | 573 | 191 | 7 |
+| Markdown | 0 | 583 | 191 | 7 |
 
 ## Source
 
@@ -30,40 +30,40 @@ Total: **16,229** lines of code across **101** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.13.0` (2026-10-22)
-- **Last commit**: 2026-10-22
+- **Latest**: `v0.14.0` (2026-11-28)
+- **Last commit**: 2026-11-28
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 573 · **Forks**: 24 · **Open issues**: 32 · **Contributors**: 9
+- **Stars**: 585 · **Forks**: 25 · **Open issues**: 32 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 15 · **Open PRs**: 2 · **Closed issues**: 30 · **Open issues**: 2 · **Commits**: 116
+- **Releases**: 28 · **Merged PRs**: 15 · **Open PRs**: 3 · **Closed issues**: 31 · **Open issues**: 1 · **Commits**: 124
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 1 | 2 | 2 | 0 | 0 | 5 |
-| 90d | 2026-08-30 | 2 | 5 | 2 | 2 | 1 | 10 |
-| last180d | 2026-06-01 | 27 | 15 | 2 | 30 | 2 | 114 |
-| 360d | 2025-12-03 | 27 | 15 | 2 | 30 | 2 | 114 |
-| last720d | 2024-12-08 | 27 | 15 | 2 | 30 | 2 | 116 |
+| 30d | 2026-10-30 | 1 | 0 | 1 | 0 | 0 | 8 |
+| last60d | 2026-09-30 | 2 | 2 | 2 | 0 | 0 | 13 |
+| 90d | 2026-08-31 | 3 | 5 | 3 | 3 | 0 | 18 |
+| last180d | 2026-06-02 | 28 | 15 | 3 | 31 | 1 | 122 |
+| 360d | 2025-12-04 | 28 | 15 | 3 | 31 | 1 | 122 |
+| last720d | 2024-12-09 | 28 | 15 | 3 | 31 | 1 | 124 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/bjarneo/ku/releases/download/v0.13.0/checksums.txt) | 500 B | `other` |
-| [ku-darwin-amd64](https://github.com/bjarneo/ku/releases/download/v0.13.0/ku-darwin-amd64) | 51.5 MiB | `native/darwin/x64` |
-| [ku-darwin-arm64](https://github.com/bjarneo/ku/releases/download/v0.13.0/ku-darwin-arm64) | 48.8 MiB | `native/darwin/arm64` |
-| [ku-linux-amd64](https://github.com/bjarneo/ku/releases/download/v0.13.0/ku-linux-amd64) | 50.4 MiB | `native/linux/x64` |
-| [ku-linux-arm64](https://github.com/bjarneo/ku/releases/download/v0.13.0/ku-linux-arm64) | 47.5 MiB | `native/linux/arm64` |
-| [ku-windows-amd64.exe](https://github.com/bjarneo/ku/releases/download/v0.13.0/ku-windows-amd64.exe) | 51.6 MiB | `native/win/x64` |
-| [ku-windows-arm64.exe](https://github.com/bjarneo/ku/releases/download/v0.13.0/ku-windows-arm64.exe) | 48.0 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/bjarneo/ku/releases/download/v0.14.0/checksums.txt) | 500 B | `other` |
+| [ku-darwin-amd64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-darwin-amd64) | 51.8 MiB | `native/darwin/x64` |
+| [ku-darwin-arm64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-darwin-arm64) | 49.2 MiB | `native/darwin/arm64` |
+| [ku-linux-amd64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-linux-amd64) | 50.8 MiB | `native/linux/x64` |
+| [ku-linux-arm64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-linux-arm64) | 47.8 MiB | `native/linux/arm64` |
+| [ku-windows-amd64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-amd64.exe) | 52.0 MiB | `native/win/x64` |
+| [ku-windows-arm64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-arm64.exe) | 48.3 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for ku lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:07:51Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:37:38Z._
