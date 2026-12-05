@@ -4,10 +4,35 @@
   visiblename: ku-bin
   version: 0.13.0
   origversion: 0.13.0-1
-  status: newest
+  status: outdated
   summary: Fast, keyboard-driven Kubernetes TUI
   maintainers:
     - jake8655@aur
+  licenses:
+    - MIT
+- repo: homebrew
+  srcname: ku
+  visiblename: ku
+  version: 0.14.0
+  origversion: null
+  status: newest
+  summary: Keyboard-driven Kubernetes terminal interface
+- repo: homebrew
+  srcname: ku
+  visiblename: ku
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Keyboard-driven Kubernetes terminal interface
+- repo: nix_stable_26_11
+  srcname: ku
+  visiblename: ku
+  version: 0.13.0
+  origversion: null
+  status: outdated
+  summary: Fast, keyboard-driven Kubernetes TUI
+  maintainers:
+    - gitkevin@pm.me
   licenses:
     - MIT
 - repo: nix_unstable
@@ -15,7 +40,7 @@
   visiblename: ku
   version: 0.13.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Fast, keyboard-driven Kubernetes TUI
   maintainers:
     - gitkevin@pm.me
