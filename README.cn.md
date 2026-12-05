@@ -36,7 +36,7 @@ x install ku
 
 ## 流行度
 
-- **Star**: 598 · **Fork**: 25 · **开放 issue**: 33 · **贡献者**: 9
+- **Star**: 600 · **Fork**: 25 · **开放 issue**: 33 · **贡献者**: 9
 
 ## 累计统计
 
@@ -46,12 +46,12 @@ x install ku
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 0 | 1 | 0 | 1 | 8 |
-| last60d | 2026-10-05 | 2 | 2 | 2 | 0 | 1 | 13 |
-| 90d | 2026-09-05 | 3 | 5 | 3 | 2 | 1 | 18 |
-| last180d | 2026-06-07 | 28 | 15 | 3 | 32 | 1 | 122 |
-| 360d | 2025-12-09 | 28 | 15 | 3 | 32 | 1 | 122 |
-| last720d | 2024-12-14 | 28 | 15 | 3 | 32 | 1 | 124 |
+| 30d | 2026-11-05 | 1 | 0 | 1 | 0 | 1 | 8 |
+| last60d | 2026-10-06 | 2 | 2 | 2 | 0 | 1 | 13 |
+| 90d | 2026-09-06 | 3 | 5 | 3 | 2 | 1 | 18 |
+| last180d | 2026-06-08 | 28 | 15 | 3 | 32 | 1 | 122 |
+| 360d | 2025-12-10 | 28 | 15 | 3 | 32 | 1 | 122 |
+| last720d | 2024-12-15 | 28 | 15 | 3 | 32 | 1 | 124 |
 
 ## Release 资产
 
@@ -65,6 +65,15 @@ x install ku
 | [ku-windows-amd64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-amd64.exe) | 52.0 MiB | `native/win/x64` |
 | [ku-windows-arm64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-arm64.exe) | 48.3 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ku) 上共有 **5** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.14.0` | ✅ latest |
+| Nix unstable | `0.13.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 ku 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ku` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -74,4 +83,4 @@ ku 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:56:42Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:56:46Z._
