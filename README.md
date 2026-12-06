@@ -36,7 +36,7 @@ Total: **18,639** lines of code across **106** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 600 · **Forks**: 25 · **Open issues**: 33 · **Contributors**: 9
+- **Stars**: 601 · **Forks**: 25 · **Open issues**: 33 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **18,639** lines of code across **106** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 0 | 1 | 0 | 1 | 8 |
-| last60d | 2026-10-06 | 2 | 2 | 2 | 0 | 1 | 13 |
-| 90d | 2026-09-06 | 3 | 5 | 3 | 2 | 1 | 18 |
-| last180d | 2026-06-08 | 28 | 15 | 3 | 32 | 1 | 122 |
-| 360d | 2025-12-10 | 28 | 15 | 3 | 32 | 1 | 122 |
-| last720d | 2024-12-15 | 28 | 15 | 3 | 32 | 1 | 124 |
+| 30d | 2026-11-06 | 1 | 0 | 1 | 0 | 1 | 8 |
+| last60d | 2026-10-07 | 2 | 2 | 2 | 0 | 1 | 13 |
+| 90d | 2026-09-07 | 3 | 5 | 3 | 2 | 1 | 18 |
+| last180d | 2026-06-09 | 28 | 15 | 3 | 32 | 1 | 61 |
+| 360d | 2025-12-11 | 28 | 15 | 3 | 32 | 1 | 122 |
+| last720d | 2024-12-16 | 28 | 15 | 3 | 32 | 1 | 124 |
 
 ## Release assets
 
@@ -65,15 +65,6 @@ Total: **18,639** lines of code across **106** files in the top 5 languages.
 | [ku-windows-amd64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-amd64.exe) | 52.0 MiB | `native/win/x64` |
 | [ku-windows-arm64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-arm64.exe) | 48.3 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/ku). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.14.0` | ✅ latest |
-| Nix unstable | `0.13.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ku lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ku` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +74,4 @@ Install metadata for ku lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:56:45Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:41:45Z._
