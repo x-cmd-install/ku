@@ -36,7 +36,7 @@ Total: **18,639** lines of code across **106** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 601 · **Forks**: 25 · **Open issues**: 33 · **Contributors**: 9
+- **Stars**: 604 · **Forks**: 25 · **Open issues**: 33 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **18,639** lines of code across **106** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 0 | 1 | 0 | 1 | 8 |
-| last60d | 2026-10-07 | 2 | 2 | 2 | 0 | 1 | 13 |
-| 90d | 2026-09-07 | 3 | 5 | 3 | 2 | 1 | 18 |
-| last180d | 2026-06-09 | 28 | 15 | 3 | 32 | 1 | 61 |
-| 360d | 2025-12-11 | 28 | 15 | 3 | 32 | 1 | 122 |
-| last720d | 2024-12-16 | 28 | 15 | 3 | 32 | 1 | 124 |
+| 30d | 2026-11-08 | 1 | 0 | 1 | 0 | 1 | 8 |
+| last60d | 2026-10-09 | 2 | 2 | 2 | 0 | 1 | 13 |
+| 90d | 2026-09-09 | 3 | 5 | 3 | 2 | 1 | 18 |
+| last180d | 2026-06-11 | 28 | 15 | 3 | 32 | 1 | 61 |
+| 360d | 2025-12-13 | 28 | 15 | 3 | 32 | 1 | 122 |
+| last720d | 2024-12-18 | 28 | 15 | 3 | 32 | 1 | 124 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for ku lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:41:45Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:47:04Z._
