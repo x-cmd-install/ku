@@ -46,12 +46,12 @@ Total: **18,639** lines of code across **106** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 0 | 2 | 0 | 1 | 8 |
-| last60d | 2026-10-20 | 2 | 0 | 3 | 0 | 1 | 12 |
-| 90d | 2026-09-20 | 2 | 3 | 4 | 2 | 1 | 13 |
-| last180d | 2026-06-22 | 11 | 11 | 4 | 10 | 1 | 34 |
-| 360d | 2025-12-24 | 28 | 15 | 4 | 32 | 1 | 122 |
-| last720d | 2024-12-29 | 28 | 15 | 4 | 32 | 1 | 124 |
+| 30d | 2026-11-20 | 1 | 0 | 2 | 0 | 1 | 8 |
+| last60d | 2026-10-21 | 2 | 0 | 3 | 0 | 1 | 8 |
+| 90d | 2026-09-21 | 2 | 2 | 4 | 2 | 1 | 13 |
+| last180d | 2026-06-23 | 11 | 11 | 4 | 10 | 1 | 32 |
+| 360d | 2025-12-25 | 28 | 15 | 4 | 32 | 1 | 122 |
+| last720d | 2024-12-30 | 28 | 15 | 4 | 32 | 1 | 124 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for ku lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:20:15Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:09:54Z._
