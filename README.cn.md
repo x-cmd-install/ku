@@ -14,14 +14,14 @@ x install ku
 
 ## 代码洞察
 
-合计: **18,639** 行代码（覆盖前 5 种语言、共 **106** 个文件）。
+合计: **23,220** 行代码（覆盖前 5 种语言、共 **133** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 18,498 | 1,235 | 1,919 | 97 |
+| Go | 23,079 | 1,337 | 2,271 | 124 |
 | Sh | 115 | 1 | 21 | 1 |
 | Makefile | 26 | 4 | 8 | 1 |
-| Markdown | 0 | 583 | 191 | 7 |
+| Markdown | 0 | 611 | 196 | 7 |
 
 ## 源代码
 
@@ -30,40 +30,40 @@ x install ku
 
 ## 发布
 
-- **最新版本**: `v0.14.0` (2026-11-28)
-- **最近提交**: 2026-11-28
+- **最新版本**: `v0.15.0` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 607 · **Fork**: 26 · **开放 issue**: 33 · **贡献者**: 9
+- **Star**: 608 · **Fork**: 26 · **开放 issue**: 33 · **贡献者**: 9
 
 ## 累计统计
 
-- **发布数**: 28 · **已合并 PR**: 15 · **开放 PR**: 4 · **已关闭 issue**: 32 · **开放 issue**: 1 · **提交数**: 124
+- **发布数**: 29 · **已合并 PR**: 15 · **开放 PR**: 0 · **已关闭 issue**: 33 · **开放 issue**: 0 · **提交数**: 132
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 1 | 0 | 2 | 0 | 1 | 8 |
-| 90d | 2026-10-01 | 2 | 2 | 3 | 0 | 1 | 13 |
-| last180d | 2026-07-03 | 10 | 11 | 4 | 9 | 1 | 29 |
-| 360d | 2026-01-04 | 28 | 15 | 4 | 32 | 1 | 122 |
-| last720d | 2025-01-09 | 28 | 15 | 4 | 32 | 1 | 124 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 8 |
+| last60d | 2026-11-01 | 2 | 0 | 0 | 1 | 0 | 16 |
+| 90d | 2026-10-02 | 3 | 2 | 0 | 1 | 0 | 21 |
+| last180d | 2026-07-04 | 11 | 11 | 0 | 10 | 0 | 37 |
+| 360d | 2026-01-05 | 29 | 15 | 0 | 33 | 0 | 130 |
+| last720d | 2025-01-10 | 29 | 15 | 0 | 33 | 0 | 132 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/bjarneo/ku/releases/download/v0.14.0/checksums.txt) | 500 B | `other` |
-| [ku-darwin-amd64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-darwin-amd64) | 51.8 MiB | `native/darwin/x64` |
-| [ku-darwin-arm64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-darwin-arm64) | 49.2 MiB | `native/darwin/arm64` |
-| [ku-linux-amd64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-linux-amd64) | 50.8 MiB | `native/linux/x64` |
-| [ku-linux-arm64](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-linux-arm64) | 47.8 MiB | `native/linux/arm64` |
-| [ku-windows-amd64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-amd64.exe) | 52.0 MiB | `native/win/x64` |
-| [ku-windows-arm64.exe](https://github.com/bjarneo/ku/releases/download/v0.14.0/ku-windows-arm64.exe) | 48.3 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/bjarneo/ku/releases/download/v0.15.0/checksums.txt) | 500 B | `other` |
+| [ku-darwin-amd64](https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-darwin-amd64) | 53.1 MiB | `native/darwin/x64` |
+| [ku-darwin-arm64](https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-darwin-arm64) | 50.4 MiB | `native/darwin/arm64` |
+| [ku-linux-amd64](https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-linux-amd64) | 52.0 MiB | `native/linux/x64` |
+| [ku-linux-arm64](https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-linux-arm64) | 49.1 MiB | `native/linux/arm64` |
+| [ku-windows-amd64.exe](https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-windows-amd64.exe) | 53.3 MiB | `native/win/x64` |
+| [ku-windows-arm64.exe](https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-windows-arm64.exe) | 49.5 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ ku 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:38:38Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:33:31Z._
