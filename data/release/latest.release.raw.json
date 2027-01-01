@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 500,
       "digest": "sha256:09786539ad3057b35242d0239431a3951ff95a361f37362d258f9c4eca6d10ce",
-      "download_count": 21,
+      "download_count": 29,
       "created_at": "2026-12-30T18:05:28Z",
       "updated_at": "2026-12-30T18:05:29Z",
       "browser_download_url": "https://github.com/bjarneo/ku/releases/download/v0.15.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 52900338,
       "digest": "sha256:476208311574efc4ab1171f49d639d6cadf7022d15dcdc18192ac0d732baa0e6",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-30T18:05:28Z",
       "updated_at": "2026-12-30T18:05:46Z",
       "browser_download_url": "https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 54571170,
       "digest": "sha256:b85e80d426cdf7a503d665c3a43531e414e751d5e5d8d120e1811a6044bef29a",
-      "download_count": 23,
+      "download_count": 31,
       "created_at": "2026-12-30T18:05:28Z",
       "updated_at": "2026-12-30T18:05:46Z",
       "browser_download_url": "https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 51445922,
       "digest": "sha256:e9e9a634a8eab90f5471e90e1bb4467b3447e786c1034f3ccf6e25b3c567c14d",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-30T18:05:28Z",
       "updated_at": "2026-12-30T18:05:43Z",
       "browser_download_url": "https://github.com/bjarneo/ku/releases/download/v0.15.0/ku-linux-arm64"
